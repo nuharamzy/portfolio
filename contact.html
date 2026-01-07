@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Me | portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">Nuha<span>Ramzy</span></a>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" style="padding: 3rem 0;">
+        <div class="container">
+            <h1>Get In Touch</h1>
+            <p>Let's discuss how i can work on my next project</p>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container">
+        <section class="section">
+            <div class="contact-container">
+                <!-- Contact Information -->
+                <div class="contact-info">
+                    <h2 style="color: #2c3e50; margin-bottom: 2rem;">Contact Information</h2>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h3>Email</h3>
+                            <p>Nuha@gmail.com</p>
+                            <p style="font-size: 0.9rem; color: #666;">I typically respond within 24 hours</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h3>Phone</h3>
+                            <p>0765432321</p>
+                            <p style="font-size: 0.9rem; color: #666;">Monday to Friday, 9am to 5pm </p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h3>Location</h3>
+                            <p>Kannattota,Srilanka</p>
+                            <p style="font-size: 0.9rem; color: #666;">remote work </p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item" style="border-bottom: none; padding-bottom: 0;">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h3>Availability</h3>
+                            <p>Available for front-end projects</p>
+                            <p style="font-size: 0.9rem; color: #666;">Starting new projects in January 2026</p>
+                        </div>
+                    </div>
+                    
+                    <h3 style="margin-top: 2rem; color: #2c3e50;">Connect with me</h3>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Contact Form -->
+                <div class="contact-info">
+                    <h2 style="color: #2c3e50; margin-bottom: 2rem;">Send a Message</h2>
+                    
+                    <form id="contactForm" style="margin-top: 1.5rem;">
+                        <div style="margin-bottom: 1.5rem;">
+                            <label for="name" style="display: block; margin-bottom: 0.5rem; font-weight: 500;">Your Name *</label>
+                            <input type="text" id="name" required style="width: 100%; padding: 0.8rem; border: 1px solid #ddd; border-radius: 5px; font-size: 1rem;">
+                        </div>
+                        
+                        <div style="margin-bottom: 1.5rem;">
+                            <label for="email" style="display: block; margin-bottom: 0.5rem; font-weight: 500;">Your Email *</label>
+                            <input type="email" id="email" required style="width: 100%; padding: 0.8rem; border: 1px solid #ddd; border-radius: 5px; font-size: 1rem;">
+                        </div>
+                        
+                        <div style="margin-bottom: 1.5rem;">
+                            <label for="subject" style="display: block; margin-bottom: 0.5rem; font-weight: 500;">Subject *</label>
+                            <input type="text" id="subject" required style="width: 100%; padding: 0.8rem; border: 1px solid #ddd; border-radius: 5px; font-size: 1rem;">
+                        </div>
+                        
+                        <div style="margin-bottom: 1.5rem;">
+                            <label for="message" style="display: block; margin-bottom: 0.5rem; font-weight: 500;">Your Message *</label>
+                            <textarea id="message" rows="6" required style="width: 100%; padding: 0.8rem; border: 1px solid #ddd; border-radius: 5px; font-size: 1rem; font-family: inherit;"></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn" style="width: 100%;">Send Message</button>
+                    </form>
+                    
+                    <p style="margin-top: 1.5rem; font-size: 0.9rem; color: #666; text-align: center;">* All fields are required. I'll get back to you as soon as possible.</p>
+                </div>
+            </div>
+        </section>
+        
+        <!-- FAQ Section -->
+        <section class="section">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            <div class="details-grid">
+                <div class="detail-card">
+                    <h3>What services do you offer?</h3>
+                    <p>I specialize in frontend development (HTML, CSS, JavaScript), responsive web design, and creating user-friendly interfaces. </p>
+                </div>
+                <div class="detail-card">
+                    <h3>What is your typical turnaround time?</h3>
+                    <p>For a standard portfolio website, I typically need 1-2 weeks. More complex projects may take 3-4 weeks. I always provide a detailed timeline after discussing project requirements.</p>
+                </div>
+                <div class="detail-card">
+                    <h3>Do you work with teams or agencies?</h3>
+                    <p>NO</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Nuha Ramzy. All rights reserved.</p>
+            <p class="copyright">Designed and developed with ❤️ using HTML, CSS, and Adobe Dreamweaver</p>
+        </div>
+    </footer>
+
+   
+</body>
+</html>
